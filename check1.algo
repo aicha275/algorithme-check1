@@ -1,0 +1,39 @@
+Algorithm Sentence_Analysis
+
+Variables:
+    ch : character
+    length ← 0
+    words ← 1
+    vowels ← 0
+
+Begin
+
+    Read(ch)
+
+    WHILE (ch ≠ '.') DO
+
+        length ← length + 1
+
+        
+        IF (ch = ' ') THEN
+            words ← words + 1
+        END_IF
+
+        // count vowels
+        IF (ch = 'a' OR ch = 'e' OR ch = 'i' OR ch = 'o' OR ch = 'u'
+            OR ch = 'A' OR ch = 'E' OR ch = 'I' OR ch = 'O' OR ch = 'U') THEN
+            vowels ← vowels + 1
+        END_IF
+
+        Read(ch)
+
+    END_WHILE
+
+    // count the final point in length
+    length ← length + 1
+
+    Write("Length = ", length)
+    Write("Words = ", words)
+    Write("Vowels = ", vowels)
+
+End
